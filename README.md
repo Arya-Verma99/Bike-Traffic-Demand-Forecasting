@@ -2,6 +2,12 @@
 
 This project forecasts bike traffic using historical counts, weather information, and station metadata. The work is centered on a notebook-based analysis of daily and 15-minute bike traffic data, with model comparison focused on time-series forecasting approaches.
 
+## Google Colab Notebook
+
+If the Jupyter Notebook (`notebook.ipynb`) does not open properly on GitHub due to its size or rendering limitations, you can access the complete notebook (including all code, outputs, and visualizations) using Google Colab:
+
+https://colab.research.google.com/drive/1_aJDMxDw-dTkDT2zxbLgk2F2aQSK8cTk?usp=sharing
+
 ## Project overview
 
 The repository contains a forecasting study for bike traffic across several counting stations. The main goal was to understand how traffic changes over time and to compare forecasting models using historical observations.
