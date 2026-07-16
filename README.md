@@ -8,7 +8,7 @@ and station metadata. The project compares multiple forecasting approaches
 
 ---
 
-## 📊 Live Notebook
+## Live Notebook
 
 If the Jupyter Notebook does not render on GitHub due to size limitations,
 access the complete notebook (all code, outputs, and visualizations) on
@@ -18,7 +18,7 @@ Google Colab:
 
 ---
 
-## 🎯 Project Objective
+## Project Objective
 
 Urban bike traffic forecasting is critical for city planners, infrastructure
 managers, and public transport authorities. Accurate predictions enable:
@@ -34,7 +34,7 @@ for Munich's bike counting network.
 
 ---
 
-## 📁 Project Structure
+## Project Structure
 
 ```text
 bike_traffic_forecasting/
@@ -52,7 +52,7 @@ bike_traffic_forecasting/
 
 ---
 
-## 📦 Dataset Summary
+## Dataset Summary
 
 | Dataset | Records | Columns | Description |
 |---|---|---|---|
@@ -76,7 +76,7 @@ bike_traffic_forecasting/
 
 ---
 
-## 🏙️ Station Overview
+## Station Overview
 
 | Station | Total Rides | Notes |
 |---|---|---|
@@ -102,7 +102,7 @@ The preparation pipeline covers:
 
 ---
 
-## 📈 Exploratory Data Analysis
+## Exploratory Data Analysis
 
 ### Key Findings
 
@@ -161,7 +161,7 @@ The preparation pipeline covers:
 
 ---
 
-## 🧪 Feature Engineering
+## Feature Engineering
 
 ### Daily Features (32 total)
 
@@ -194,7 +194,7 @@ Additional sub-hourly features beyond the daily set:
 
 ---
 
-## 🤖 Models
+## Models
 
 ### Baseline Models
 
@@ -305,7 +305,7 @@ LightGBM tuned selected as final production model due to equivalent
 
 ---
 
-## 🏆 Final Results
+## Final Results
 
 ### Complete Model Leaderboard
 
@@ -346,7 +346,7 @@ LightGBM tuned selected as final production model due to equivalent
 
 ---
 
-## 📉 Evaluation Metrics
+## Evaluation Metrics
 
 | Metric | Formula | Why Used |
 |---|---|---|
@@ -361,7 +361,7 @@ LightGBM tuned selected as final production model due to equivalent
 
 ---
 
-## 🔮 Final Forecast Output
+## Final Forecast Output
 
 The tuned LightGBM model generates:
 
@@ -379,7 +379,7 @@ Forecasts correctly capture:
 
 ---
 
-## ⚠️ Limitations
+## Limitations
 
 | Limitation | Impact | Potential Fix |
 |---|---|---|
@@ -391,7 +391,7 @@ Forecasts correctly capture:
 
 ---
 
-## 🚀 Future Work
+## Future Work
 
 | Improvement | Expected MAE Gain | Effort |
 |---|---|---|
@@ -404,7 +404,7 @@ Forecasts correctly capture:
 
 ---
 
-## ⚙️ Dependencies
+## Dependencies
 
 ```bash
 pip install -r requirements.txt
@@ -430,7 +430,7 @@ notebook
 
 ---
 
-## 🗂️ Reproduction Steps
+## Reproduction Steps
 
 ```bash
 # 1. Clone the repository
@@ -454,7 +454,7 @@ jupyter notebook notebook.ipynb
 
 ---
 
-## 📌 Key Takeaway
+## Key Takeaway
 
 > LightGBM with 32 daily / 45 sub-hourly engineered features achieved
 > an **80% MAE reduction** from the global mean baseline on daily data
